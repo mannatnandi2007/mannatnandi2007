@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2EA1F8&center=true&vCenter=true&width=500&lines=Currently+building+YUVAA+Saarthi;Upskilling+in+DSA+%26+Agentic+Systems;Learning+AI%2FML" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2EA1F8&center=true&vCenter=true&width=500&lines=Upskilling+in+DSA+%26+Agentic+Systems;Learning+AI%2FML" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -21,7 +21,6 @@
 -  I'm a **3rd year Computer Science Engineering student**
 -  Currently upskilling in **DSA** and **Agentic AI Systems**
 -  Learning **AI/ML** in depth
--  Currently working on **YUVAA Saarthi** — a youth well-being AI companion app
 -  I enjoy vibe-coding with AI agents and wiring up backend integrations
 -  Comfortable working across the stack — from frontend polish to backend logic
 
@@ -44,17 +43,6 @@
 | **Backend / Core** | Java, Python |
 | **AI** | Agentic AI systems, AI-agent-assisted (vibe-coded) development |
 | **In progress** | DSA, AI/ML fundamentals |
-
----
-
-### Currently Building — YUVAA Saarthi
-
-**YUVAA Saarthi** is a youth well-being AI companion web app. It offers AI-driven chat support for mental health, reproductive health, and relationship concerns, with built-in **crisis (extreme-point) detection** that automatically alerts emergency contacts via call and SMS when a user is at risk.
-
--  AI companion chat tuned for youth well-being topics, with Hinglish/code-switching support
--  Crisis detection pipeline that escalates to prioritized emergency contacts (call + SMS)
--  Abuse-aware routing — sensitive cases are directed to counselor/helpline resources instead of personal contacts
--  Built with a 4-person team, with my role as an all-rounder and reviewer across the stack
 
 ---
 
